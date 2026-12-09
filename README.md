@@ -29,4 +29,4 @@ public/                 everything Cloudflare serves
 
 ## Editing
 
-Edit the HTML in `public/` directly; styles live in `assets/css/site.css`. Screenshots must never show a real child's or caregiver's name. Before the page goes live, fill in the placeholders on the privacy page: `[CONTACT EMAIL]`, `[BUSINESS NAME]` and `[DATE]`.
+Edit the HTML in `public/` directly; styles live in `assets/css/site.css`. Screenshots must never show a real child's or caregiver's name. When the privacy policy changes, update its "Last updated" date.
