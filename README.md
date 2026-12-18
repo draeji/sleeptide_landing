@@ -33,3 +33,5 @@ public/                 everything Cloudflare serves
 ## Editing
 
 Edit the HTML in `public/` directly; styles live in `assets/css/site.css`. Screenshots must never show a real child's or caregiver's name. When the privacy policy changes, update its "Last updated" date.
+
+Assets under `/assets/` are cached for a week (`_headers`). After changing `site.css` or `zoom.js`, bump the `?v=` date on every page that links them, or returning visitors keep the old file.
