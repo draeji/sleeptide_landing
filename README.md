@@ -1,6 +1,6 @@
 # Sleeptide landing page
 
-The marketing site for Sleeptide: a home page and the privacy policy. Plain static HTML and CSS with no build step, no JavaScript, no cookies and no third-party requests. Fonts (Quicksand and Manrope, SIL Open Font License) and pictures are served from this repository.
+The marketing site for Sleeptide: a home page and the privacy policy. Plain static HTML and CSS with no build step, no cookies and no third-party requests. The only script is `assets/js/zoom.js` (first-party, CSP `script-src 'self'`), which floats a clicked screenshot to the middle of the screen; the page works without it. Fonts (Quicksand and Manrope, SIL Open Font License) and pictures are served from this repository.
 
 The design follows the Sleeptide marketing design language (`docs/design/MARKETING_DESIGN.md` in the app repository, ADR 0110), which is based on the app's Cozy Night theme.
 
@@ -16,6 +16,7 @@ public/                 everything Cloudflare serves
   favicon.svg           logo favicon, switches to the light-stroke logo in dark mode
   favicon.png           48 px fallback; apple-touch-icon.png is the app icon
   assets/css/site.css   all styles
+  assets/js/zoom.js     click-to-enlarge for screenshots (no data, no requests)
   assets/fonts/         self-hosted variable fonts and their licences
   assets/img/           logo, gold-ink night drawings, paper grain
   assets/shots/         app and web screenshots (Cozy Night, test children only, browser chrome cropped)
