@@ -12,13 +12,14 @@ public/                 everything Cloudflare serves
   privacy/index.html    privacy policy (/privacy/)
   404.html              not-found page
   _headers              security and cache headers (Cloudflare Pages)
-  robots.txt
+  robots.txt            points to sitemap.xml (home and privacy policy)
   favicon.svg           logo favicon, switches to the light-stroke logo in dark mode
   favicon.png           48 px fallback; apple-touch-icon.png is the app icon
   assets/css/site.css   all styles
   assets/fonts/         self-hosted variable fonts and their licences
   assets/img/           logo, gold-ink night drawings, paper grain
-  assets/shots/         app screenshots (Cozy Night, names replaced)
+  assets/shots/         app and web screenshots (Cozy Night, test children only, browser chrome cropped)
+  assets/og.jpg         1200 x 630 link preview image
 ```
 
 ## Cloudflare Pages settings

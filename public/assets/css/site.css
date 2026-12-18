@@ -25,3 +25,4 @@ details summary{cursor:pointer;list-style:none;font:700 18px/1.4 Quicksand,sans-
 details summary::-webkit-details-marker{display:none}
 @media(max-width:640px){header .nav a:not(.btn){display:none}#night ol li{grid-template-columns:minmax(0,1fr)!important;gap:4px!important}}
 @media(max-width:520px){header .nav{display:none}}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(184,147,74,.55);color:#E6EBF5;font:500 14.5px Manrope,sans-serif}
