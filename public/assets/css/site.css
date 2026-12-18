@@ -24,7 +24,6 @@ a{color:#FBBF24;text-decoration:none}a:hover{color:#FCD34D}
 details summary{cursor:pointer;list-style:none;font:700 18px/1.4 Quicksand,sans-serif;color:#E6EBF5;padding:18px 0}
 details summary::-webkit-details-marker{display:none}
 @media(max-width:640px){header .nav a:not(.btn){display:none}#night ol li{grid-template-columns:minmax(0,1fr)!important;gap:4px!important}}
-@media(max-width:520px){header .nav{display:none}}
 .chip{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(184,147,74,.55);color:#E6EBF5;font:500 14.5px Manrope,sans-serif}
 .zoomable{cursor:zoom-in}
 .zoom-overlay{position:fixed;inset:0;z-index:50;background:rgba(5,8,15,.86);opacity:0;transition:opacity .38s ease;cursor:zoom-out}
