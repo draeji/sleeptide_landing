@@ -21,7 +21,7 @@
   function night() {
     return { title: 'Asleep for', since: day(19, 48), sub: 'In bed since 19:27 · fell asleep at 19:48',
       cols: [['Time to fall asleep', '21 min', 'Usually 16 min · +5 min tonight'],
-        ['Exp. final wake', '06:35', 'Usually 06:18–06:50 (14 nights)']],
+        ['Exp. first wake', '00:47', 'Usually 00:05–01:48 (14 nights)']],
       actions: ['Woke'] };
   }
   function nap(s) {
@@ -44,6 +44,7 @@
     var state = make(el.dataset.live), clk = clock(el.dataset.live), q = function (s) { return el.querySelector(s); };
     var woke = null, fed = false, ended = null;
     function draw() {
+      q('.lc-art').src = '/assets/img/' + (state.title === 'Awake for' ? 'sun_moon' : 'moon_cloud') + '.png';
       q('.lc-title').textContent = woke ? 'Awake for' : state.title;
       q('.lc-sub').textContent = woke ? 'Woke at ' + hm(woke) + (fed ? ' · 1 feed' : '') : ended || state.sub;
       el.querySelectorAll('.lc-col').forEach(function (c, i) {
