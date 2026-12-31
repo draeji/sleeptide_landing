@@ -78,3 +78,5 @@ details summary::-webkit-details-marker{display:none}
 .slots.pair{grid-template-columns:240px minmax(0,1fr);align-items:center}.slots.pair .wide{grid-column:auto}
 .slot.photo{aspect-ratio:4/3;max-width:none}
 @media(max-width:860px){.slots.pair{grid-template-columns:minmax(0,1fr)}}
+/* Short pages keep the scrollbar, so the top bar never shifts between pages. */
+html{overflow-y:scroll}
