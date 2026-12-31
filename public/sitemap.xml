@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://sleeptide.rest/</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://sleeptide.rest/privacy/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://sleeptide.rest/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://sleeptide.rest/a-day/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://sleeptide.rest/features/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://sleeptide.rest/devices/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://sleeptide.rest/your-data/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://sleeptide.rest/questions/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://sleeptide.rest/story/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://sleeptide.rest/privacy/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
