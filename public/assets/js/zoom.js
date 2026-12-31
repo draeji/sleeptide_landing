@@ -27,6 +27,12 @@
     return 'translate(' + (from.left - to.left) + 'px,' + (from.top - to.top) + 'px) scale(' + sx + ',' + sy + ')';
   }
 
+  function corners(img, from, to) {
+    var own = getComputedStyle(img).borderRadius;
+    if (own.indexOf('%') > 0) return own; // scales with the picture
+    return parseFloat(own) * to.width / from.width + 'px';
+  }
+
   function show(img) {
     var to = target(img), from = shown(img);
     var overlay = document.createElement('div');
@@ -40,6 +46,7 @@
     clone.style.width = to.width + 'px';
     clone.style.height = to.height + 'px';
     clone.style.transform = fromTo(clone, from, to);
+    clone.style.borderRadius = corners(img, from, to);
     document.body.appendChild(overlay);
     document.body.appendChild(clone);
     img.style.visibility = 'hidden';
@@ -48,6 +55,8 @@
       requestAnimationFrame(function () {
         overlay.classList.add('on');
         clone.style.transform = 'none';
+        if (clone.style.borderRadius.indexOf('%') < 0) clone.style.borderRadius = '';
+        else clone.style.border = '0';
       });
     });
   }
@@ -56,7 +65,9 @@
     if (!open) return;
     var o = open;
     open = null;
-    o.clone.style.transform = fromTo(o.clone, shown(o.img), o.to);
+    var back = shown(o.img);
+    o.clone.style.transform = fromTo(o.clone, back, o.to);
+    o.clone.style.borderRadius = corners(o.img, back, o.to);
     o.overlay.classList.remove('on');
     setTimeout(function () {
       o.img.style.visibility = '';
@@ -65,16 +76,14 @@
     }, MS);
   }
 
-  document.querySelectorAll('img.shot').forEach(function (img) {
-    img.classList.add('zoomable');
-    img.tabIndex = 0;
-    img.setAttribute('role', 'button');
-    img.addEventListener('click', function (e) {
+  // Each picture is a link to its file, so it still opens without this script.
+  document.querySelectorAll('a.zoom').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
       e.stopPropagation();
-      if (open) hide(); else show(img);
-    });
-    img.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (open) hide(); else show(img); }
+      var img = a.querySelector('img');
+      if (open) hide(); else if (img.naturalWidth) show(img);
     });
   });
   document.addEventListener('click', function () { if (open) hide(); });
