@@ -91,3 +91,6 @@ html{overflow-y:scroll}
 .slots.two.in{margin-top:0;gap:18px;align-items:start}@media(max-width:860px){.slots.two.in{grid-template-columns:1fr 1fr}}
 .zoom{display:block;width:100%;cursor:zoom-in}.zoom.band{max-width:520px}
 .zoom-img{transition:transform .38s cubic-bezier(.2,.8,.2,1),border-radius .38s cubic-bezier(.2,.8,.2,1)}@media(prefers-reduced-motion:reduce){.zoom-img{transition:none}}
+/* Few words and one picture: side by side on a wide screen. */
+@media(min-width:861px){.beside{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;align-items:center}.beside .items{grid-template-columns:minmax(0,1fr)}.beside .slots{margin-top:0;grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.beside .slots{grid-template-columns:minmax(0,1fr)}.beside figure{margin:0 auto}}
