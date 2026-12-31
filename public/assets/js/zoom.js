@@ -28,7 +28,9 @@
   }
 
   function corners(img, from, to) {
-    return parseFloat(getComputedStyle(img).borderTopLeftRadius) * to.width / from.width + 'px';
+    var own = getComputedStyle(img).borderRadius;
+    if (own.indexOf('%') > 0) return own; // scales with the picture
+    return parseFloat(own) * to.width / from.width + 'px';
   }
 
   function show(img) {
@@ -53,7 +55,8 @@
       requestAnimationFrame(function () {
         overlay.classList.add('on');
         clone.style.transform = 'none';
-        clone.style.borderRadius = '';
+        if (clone.style.borderRadius.indexOf('%') < 0) clone.style.borderRadius = '';
+        else clone.style.border = '0';
       });
     });
   }
