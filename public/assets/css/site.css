@@ -80,3 +80,17 @@ details summary::-webkit-details-marker{display:none}
 @media(max-width:860px){.slots.pair{grid-template-columns:minmax(0,1fr)}}
 /* Short pages keep the scrollbar, so the top bar never shifts between pages. */
 html{overflow-y:scroll}
+/* Real screenshots, without the phone's status bar. */
+.pic{display:block;width:100%;height:auto;box-sizing:border-box;border:1px solid rgba(184,147,74,.45);border-radius:24px;background:#141B28}
+.pic.wide{border-radius:14px}.pic.band{max-width:520px;border-radius:20px}.pic.photo{border-radius:20px}
+.slots figure{margin:0;max-width:260px}.slots figure.wide{max-width:none}
+.slots figcaption{margin-top:10px;font:500 14px/1.4 Manrope,sans-serif;color:#A9B4C4;text-align:center}
+.stack{display:grid;gap:24px}.slots.two{grid-template-columns:1fr 1fr}
+.slots.five{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+@media(max-width:860px){.slots.two{grid-template-columns:minmax(0,1fr)}.slots.pair>div>figure:not(.wide){margin:0 auto}.slots.five{grid-template-columns:1fr 1fr}}
+.slots.two.in{margin-top:0;gap:18px;align-items:start}@media(max-width:860px){.slots.two.in{grid-template-columns:1fr 1fr}}
+.zoom{display:block;width:100%;cursor:zoom-in}.zoom.band{max-width:520px}
+.view{border:0;padding:0;background:none;max-width:96vw;max-height:94vh;overflow:visible;cursor:zoom-out}
+.view img{display:block;max-width:96vw;max-height:94vh;width:auto;height:auto;border-radius:20px}
+.view::backdrop{background:rgba(5,8,14,.86)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);border:0;padding:0}
